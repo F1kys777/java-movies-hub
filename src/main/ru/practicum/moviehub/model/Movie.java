@@ -14,11 +14,16 @@ public class Movie {
     }
 
     public int getId() {
-        return id; }
+        return id;
+    }
+
     public String getTitle() {
-        return title; }
+        return title;
+    }
+
     public int getYear() {
-        return year; }
+        return year;
+    }
 
     @Override
     public boolean equals(Object o) {
