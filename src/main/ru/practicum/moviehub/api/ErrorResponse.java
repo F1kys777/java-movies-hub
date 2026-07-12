@@ -12,7 +12,9 @@ public class ErrorResponse {
     }
 
     public String getError() {
-        return error; }
+        return error;
+    }
     public List<String> getDetails() {
-        return details; }
+        return details;
+    }
 }
