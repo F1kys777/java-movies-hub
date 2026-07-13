@@ -8,7 +8,8 @@ public class RequestDTO {
         return title;
     }
 
-    public int getYear() {return year;
+    public int getYear() {
+        return year;
     }
 
 }
